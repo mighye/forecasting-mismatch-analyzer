@@ -1,0 +1,256 @@
+psic_code,industry
+11,Growing of non-perennial crops
+12,Growing of perennial crops
+13,Plant propagation
+14,Animal production
+15,Support activities to agriculture and post-harvest crop activities
+17,"Hunting, trapping and related service activities"
+21,Silviculture and other forestry activities
+22,Logging
+23,Gathering of non-wood forest products
+24,Support services to forestry
+31,Fishing
+32,Aquaculture
+51,Mining of hard coal
+52,Mining of lignite
+61,Extraction of crude petroleum
+62,Extraction of natural gas
+71,Mining of iron ores
+72,Mining of non-ferrous metal ores
+81,"Quarrying of stone, sand and clay"
+89,"Mining and quarrying, n.e.c."
+91,Support activities for petroleum and gas extraction
+99,Support activities for other mining and quarrying
+101,Processing and preserving of meat
+102,"Processing and preserving of fish, crustaceans and mollusks"
+103,Processing and preserving of fruits and vegetables
+104,Manufacture of vegetable and animal oils and fats
+105,Manufacture of dairy products
+106,"Manufacture of grain mill products, starches and starch products"
+107,Manufacture of other food products
+108,Manufacture of prepared animal feeds
+110,Manufacture of beverages
+120,Manufacture of tobacco products
+131,"Spinning, weaving and finishing of textiles"
+139,Manufacture of other textiles
+141,"Manufacture of wearing apparel, except fur apparel"
+142,Custom tailoring and dressmaking
+143,Manufacture of knitted and crocheted apparel
+144,Manufacture of articles of fur
+151,Tanning and dressing of leather; manufacture of luggage and handbagsThis group includes the manufacture of leather and fur and products thereof.
+152,Manufacture of footwear
+161,Sawmilling and planing of wood
+162,"Manufacture of products of wood, cork, straw and plaiting materials"
+170,Manufacture of paper and paper products
+181,Printing and service activities related to printing
+182,Reproduction of recorded media
+191,Manufacture of coke oven products
+192,Manufacture of refined petroleum products
+199,Manufacture of other fuel products
+201,Manufacture of basic chemicals
+202,"Manufacture of other chemical products, n.e.c."
+203,Manufacture of man-made fibers
+210,"Manufacture of pharmaceuticals, medicinal chemical and botanical products"
+221,Manufacture of rubber products
+222,Manufacture of plastics products
+231,Manufacture of glass and glass products
+239,"Manufacture of non-metallic mineral products, n.e.c."
+241,Manufacture of basic iron and steel
+242,Manufacture of basic precious and other non-ferrous metals
+243,Casting of metals
+251,"Manufacture of structural metal products, tanks, reservoirs and steam generators"
+252,Manufacture of weapons and ammunition
+259,Manufacture of other fabricated metal products; metal working service activities
+261,Manufacture of electronic components
+262,Manufacture of computers and peripheral equipment and accessories
+263,Manufacture of communication equipment
+264,Manufacture of consumer electronics
+265,"Manufacture of measuring, testing, navigating and control equipment; watches and clocks"
+266,"Manufacture of irradiation, electromedical and electrotherapeutic equipment"
+267,Manufacture of optical instruments and photographic equipment
+268,Manufacture of magnetic and optical media
+271,"Manufacture of electric motors, generators, transformers and electricity distribution and control apparatus"
+272,Manufacture of batteries and accumulators
+273,Manufacture of wiring and wiring devices
+274,Manufacture of electric lighting equipment
+275,Manufacture of domestic appliances
+279,Manufacture of other electrical equipment
+281,Manufacture of general purpose machinery
+282,Manufacture of special purpose machinery
+291,Manufacture of motor vehicles
+292,Manufacture of bodies (coachwork) for motor vehicles; manufacture of trailers and semi-trailers
+293,Manufacture of parts and accessories for motor vehicles
+301,Building of ships and boats
+302,Manufacture of railway locomotive and rolling stock
+303,Manufacture of air and spacecraft and related machinery
+304,Manufacture of military fighting vehicles
+309,"Manufacture of transport equipment, n.e.c."
+310,Manufacture of furniture
+321,"Manufacture of jewelry, bijouterie and related articles"
+322,Manufacture of musical instruments
+323,Manufacture of sports goods
+324,Manufacture of games and toys
+325,Manufacture of medical and dental instruments and supplies
+329,"Other manufacturing, n.e.c."
+331,"Repair of fabricated metal products, machinery and equipment"
+332,Installation of industrial machinery and equipment
+351,"Electric power generation, transmission and distribution"
+352,Manufacture of gas; distribution of gaseous fuels through mains
+353,"Steam, air conditioning supply and production of ice"
+360,"Water collection, treatment and supply"
+370,Sewerage
+381,Waste collection
+382,Waste treatment and disposal
+383,Materials recovery
+390,Remediation activities and other waste management services
+410,Construction of buildings
+421,Construction of roads and railways
+422,Construction of utility projects
+422,Construction of telecommunication lines and pipelines
+422,Water main and line construction
+422,Construction of gas and energy pipelines
+422,Construction of electric power lines
+422,"Other construction of utility projects, n.e.c."
+429,Construction of other civil engineering projects
+431,Demolition and site preparation
+431,Demolition
+431,Site preparation
+432,"Electrical, plumbing and other construction installation activities"
+432,Electrical installation
+432,"Plumbing, heat and air-conditioning installation"
+432,Other construction installation
+433,Building completion and finishing
+439,Other specialized construction activities
+451,Sale of motor vehicles
+452,Maintenance and repair of motor vehicles
+453,Sale of motor vehicle parts and accessories
+454,"Sale, maintenance and repair of motorcycles and related parts and accessories"
+461,Wholesale on a fee or contract basis
+462,Wholesale of agricultural raw materials and live animals
+463,"Wholesale of food, beverages and tobacco"
+464,Wholesale of household goods
+465,"Wholesale of machinery, equipment and supplies"
+466,Other specialized wholesale
+469,Non-specialized wholesale trade
+471,Retail sale in non-specialized stores
+472,"Retail sale of food, beverages and tobacco in specialized stores"
+473,Retail sale of automotive fuel in specialized stores
+474,Retail sale of information and communications equipment in specialized stores
+475,Retail sale of other household equipment in specialized stores
+476,Retail sale of cultural and recreation goods in specialized stores
+477,Retail sale of other goods in specialized stores
+478,Retail sale via stalls and markets
+479,"Retail trade not in stores, stalls or markets"
+491,Transport via railways
+492,Transport via buses
+493,Other land transport
+494,Transport via pipeline
+501,Sea and coastal water transport
+502,Inland water transport
+511,Passenger air transport
+512,Freight air transport
+521,Warehousing and storage
+522,Support activities for transportation
+531,Postal activities
+532,Courier activities
+551,Short term accommodation activities
+559,Other accommodation
+561,Restaurants and mobile food service activities
+562,Event catering and other food service activities
+563,Beverage serving activities
+581,"Publishing of books, periodicals and other publishing activities"
+582,Software publishing
+591,"Motion picture, video and television programme production activities"
+592,Sound recording and music publishing activities
+601,Radio broadcasting
+602,Television programming and broadcasting activities
+611,Wired telecommunications activities
+612,Wireless telecommunications activities
+613,Satellite telecommunications activities
+619,Other telecommunications activities
+620,"Computer programming, consultancy and related activities"
+631,"Data processing, hosting and related activities; web portals"
+639,Other information service activities
+641,Monetary intermediation
+642,Activities of holding companies
+643,"Trusts, funds and other financial vehicles"
+649,"Other financial service activities, except insurance and pension funding activities"
+651,Insurance
+652,Reinsurance
+653,Pension funding
+661,"Activities auxiliary to financial service, except insurance and pension funding"
+662,Activities auxiliary to insurance and pension funding
+663,Fund management activities
+681,Real estate activities with own or leased property
+682,Real estate activities on a fee or contract basis
+691,Legal activities
+692,"Accounting, bookkeeping and auditing activities; tax consultancy"
+701,Activities of head offices
+702,Management consultancy activities
+711,Architectural and engineering activities and related technical consultancy
+712,Technical testing and analysis
+721,Research and experimental development on natural sciences and engineering
+722,Research and experimental development on social sciences and humanities
+723,Research and experimental development in information technology
+731,Advertising
+732,Market research and public opinion polling
+741,Specialized design activities
+742,Photographic activities
+749,"Other professional, scientific and technical activities, n.e.c."
+750,Veterinary activities
+771,"Renting and leasing of motor vehicles (except motorcycle, caravans, campers)"
+772,Renting and leasing of personal and household goods
+773,"Renting and leasing of other machinery, equipment and tangible goods"
+774,"Leasing of intellectual property and similar products, except copyrighted works"
+781,Activities of employment placement agencies
+782,Temporary employment agency activities
+783,Other human resources provision
+791,Travel agency and tour operator activities
+799,Other reservation service and related activities
+801,Private security activities
+802,Security systems service activities
+803,Investigation activities
+811,Combined facilities support activities
+812,Cleaning activities
+813,Landscape care and maintenance service activities
+821,Office administrative and support activities
+822,Call centers and other related activities
+823,Organization of conventions and trade shows
+829,"Business support service activities, n.e.c."
+841,Education
+842,Provision of services to the community as a whole
+843,Compulsory social security activities
+851,Pre-primary/pre-school education
+852,Primary/elementary education
+853,Secondary/High School Education
+854,Higher education
+855,Other education services
+856,Educational support services
+861,Hospital activities
+862,Medical and dental practice activities
+869,Other human health activities
+871,Residential nursing care facilities
+872,"Residential care activities for mental retardation, mental health and substance abuse"
+873,Residential care activities for the elderly and disabled
+879,"Other residential care activities, n.e.c."
+881,Social work activities without accommodation for the elderly and disabled
+889,"Other social work activities without accommodation, n.e.c."
+900,"Creative, arts and entertainment activities"
+910,"Libraries, archives, museums and other cultural activities"
+920,Gambling and betting activities
+931,Sports activities
+932,Other amusement and recreation activities
+941,"Activities of business, employers and professional membership organizations"
+942,Activities of trade unions
+949,Activities of other membership organizations
+951,Repair of computers and communications equipment
+952,Repair of personal and household goods
+961,"Personal services for wellness, except sports activities"
+962,Laundry services
+963,Funeral and related activities
+964,Domestic services
+969,"Other personal service activities, n.e.c."
+970,Activities of households as employers of domestic personnel
+981,Undifferentiated goods-producing activities of private households for own use
+982,Undifferentiated services-producing activities of private households for own use
+990,Activities of extra-territorial organizations and bodies
