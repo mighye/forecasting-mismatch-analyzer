@@ -383,9 +383,9 @@ def forecast_plot(indicator, view_mode, start_year, start_month, end_year, end_m
     freq = freq_map.get(view_mode, "MS")
 
     if (compare_years and len(compare_years) == 2) or show_backtest:
-        fig, (ax1, ax2) = plt.subplots(2, 1, figsize=(15, 12))
+        fig, (ax1, ax2) = plt.subplots(2, 1, figsize=(12, 6.5))
     else:
-        fig, ax1 = plt.subplots(1, 1, figsize=(15, 8))
+        fig, ax1 = plt.subplots(1, 1, figsize=(12, 4.5))
         ax2 = None
     
     total_months = (display_end.year - display_start.year) * 12 + (display_end.month - display_start.month + 1)
@@ -658,9 +658,10 @@ def forecast_plot(indicator, view_mode, start_year, start_month, end_year, end_m
     model_type = "Linear Regression" if use_linear_regression else "Holt-Winters"
     smoothed_status = "with Smoothed Values" if show_smoothed and not use_linear_regression else ""
     main_title = f"{model_type} Forecast {smoothed_status} — {view_mode} view\n({start_month_name} {start_year} to {end_month_name} {end_year})"
-    ax1.set_title(main_title, fontsize=14, pad=20)
-    ax1.set_xlabel("Date")
-    ax1.set_ylabel("Value")
+    ax1.set_title(main_title, fontsize=8, pad=10)
+    ax1.set_xlabel("Date", fontsize=6)
+    ax1.set_ylabel("Value", fontsize=6)
+    ax1.tick_params(axis='both', labelsize=6)
     ax1.grid(True, alpha=0.3)
     
     ax1.set_xlim(display_start, display_end)
@@ -695,17 +696,19 @@ def forecast_plot(indicator, view_mode, start_year, start_month, end_year, end_m
         [h.get_label() for h in indicator_handles + style_handles],
         loc='upper left',
         bbox_to_anchor=(1.02, 1),
-        fontsize=9,
+        fontsize=6,
         frameon=True,
         title="Legend"
     )
+    if legend and legend.get_title():
+        legend.get_title().set_fontsize(6)
     if legend:
         legend.set_draggable(True)
         
         # Add backtest accuracy information
     if backtest_info_text:
         ax2.text(0.02, 0.98, f"Backtest Accuracy:\n{backtest_info_text}", transform=ax2.transAxes,
-                verticalalignment='top', fontsize=8, bbox=dict(boxstyle="round,pad=0.3", 
+                verticalalignment='top', fontsize=7, bbox=dict(boxstyle="round,pad=0.2", 
                 facecolor="lightyellow", alpha=0.7))
     
     # Handle year comparison if not showing backtest
@@ -771,9 +774,10 @@ def forecast_plot(indicator, view_mode, start_year, start_month, end_year, end_m
                         label=f"{ind} ({newer_year})")
         
         # Set comparison chart properties
-        ax2.set_title(f"Year Comparison: {older_year} vs {newer_year} (Dotted: {older_year}, Solid: {newer_year})", fontsize=13)
-        ax2.set_xlabel(f"Time Period ({view_mode})")
-        ax2.set_ylabel("Value")
+        ax2.set_title(f"Year Comparison: {older_year} vs {newer_year} (Dotted: {older_year}, Solid: {newer_year})", fontsize=10, pad=10)
+        ax2.set_xlabel(f"Time Period ({view_mode})", fontsize=9)
+        ax2.set_ylabel("Value", fontsize=9)
+        ax2.tick_params(axis='both', labelsize=8)
         ax2.grid(True, alpha=0.3)
         
         # Set x-axis ticks and labels for comparison chart
@@ -816,14 +820,16 @@ def forecast_plot(indicator, view_mode, start_year, start_month, end_year, end_m
             indicator_labels + [h.get_label() for h in style_handles],
             loc='upper left',
             bbox_to_anchor=(1.02, 1),
-            fontsize=9,
+            fontsize=7,
             frameon=True,
             title="Legend"
         )
+        if legend and legend.get_title():
+            legend.get_title().set_fontsize(8)
         legend.set_draggable(True)
 
     fig.tight_layout()
-    plt.subplots_adjust(right=0.82)  
+    plt.subplots_adjust(right=0.85)
     fig.autofmt_xdate()
     return fig, forecasts_out
 
@@ -863,18 +869,18 @@ def open_mismatch_analyzer():
     # 2. Create the New Window
     mismatch_win = tk.Toplevel(root)
     mismatch_win.title("Supply-Demand Mismatch Analyzer")
-    mismatch_win.geometry("950x700")
+    mismatch_win.geometry("860x560")
     mismatch_win.configure(bg=ProfessionalTheme.COLORS['background'])
 
     # Title
     ttk.Label(mismatch_win, text="📊 Occupational Supply vs. Demand", 
-              font=ProfessionalTheme.FONTS['title'],
+              font=ProfessionalTheme.FONTS['heading'],
               foreground=ProfessionalTheme.COLORS['primary'],
               background=ProfessionalTheme.COLORS['background']).pack(pady=(15, 5))
 
     # 3. Control Panel
     control_frame = ttk.Frame(mismatch_win, style="Card.TFrame")
-    control_frame.pack(fill="x", padx=20, pady=10)
+    control_frame.pack(fill="x", padx=10, pady=10)
 
     # Local UI Variables
     local_s_year = tk.StringVar(value="2023")
@@ -899,7 +905,7 @@ def open_mismatch_analyzer():
     ttk.Spinbox(control_frame, from_=1, to=50, textvariable=top_n_var, width=4).pack(side="left", padx=5)
 
     chart_frame = ttk.Frame(mismatch_win)
-    chart_frame.pack(fill="both", expand=True, padx=20, pady=5)
+    chart_frame.pack(fill="both", expand=True, padx=14, pady=4)
 
     canvas_widget = [None, None]
 
@@ -932,7 +938,7 @@ def open_mismatch_analyzer():
         agg_df = agg_df.sort_values(by='job_vacancies', ascending=False).head(top_n_var.get())
 
         # Plot chart
-        fig, ax = plt.subplots(figsize=(10, 5.5))
+        fig, ax = plt.subplots(figsize=(8.5, 3.9))
         fig.patch.set_facecolor(ProfessionalTheme.COLORS['background'])
         ax.set_facecolor(ProfessionalTheme.COLORS['background'])
 
@@ -941,11 +947,12 @@ def open_mismatch_analyzer():
         ax.barh(categories, -agg_df['job_vacancies'], color='#E74C3C', label='Demand (Vacancies)', height=0.6)
 
         ax.axvline(0, color='black', linewidth=1)
-        ax.set_xlabel("Number of People / Available Jobs")
-        ax.set_title(f"Mismatches ({start_date.strftime('%b %Y')} to {end_date.strftime('%b %Y')})", pad=15)
+        ax.set_xlabel("Number of People / Available Jobs", fontsize=6)
+        ax.set_title(f"Mismatches ({start_date.strftime('%b %Y')} to {end_date.strftime('%b %Y')})", fontsize=6, pad=8)
         ax.grid(True, alpha=0.2, axis='x')
+        ax.tick_params(axis='both', labelsize=6)
         ax.set_xticklabels([str(abs(int(tick))) for tick in ax.get_xticks()])
-        ax.legend(loc='upper right')
+        ax.legend(loc='upper right', fontsize=6)
         fig.tight_layout()
 
         canvas = FigureCanvasTkAgg(fig, master=chart_frame)
@@ -1878,38 +1885,14 @@ root = tk.Tk()
 root.title("Rawr")
 root.state("zoomed")
 
-# SCROLLBAR SETUP for small screens
-wrapper_frame = tk.Frame(root)
-wrapper_frame.pack(fill=tk.BOTH, expand=1)
-
-main_scroll_canvas = tk.Canvas(wrapper_frame, highlightthickness=0)
-main_scroll_canvas.pack(side=tk.LEFT, fill=tk.BOTH, expand=1)
-
-scrollbar = ttk.Scrollbar(wrapper_frame, orient=tk.VERTICAL, command=main_scroll_canvas.yview)
-scrollbar.pack(side=tk.RIGHT, fill=tk.Y)
-
-main_scroll_canvas.configure(yscrollcommand=scrollbar.set)
-
-scrollable_frame = ttk.Frame(main_scroll_canvas)
-canvas_window = main_scroll_canvas.create_window((0,0), window=scrollable_frame, anchor="nw")
-
-main_scroll_canvas.bind('<Configure>', lambda e: main_scroll_canvas.itemconfig(canvas_window, width=e.width))
-
-# This line safely enables your Mac's trackpad/mouse wheel 
-main_scroll_canvas.bind_all("<MouseWheel>", lambda e: main_scroll_canvas.yview_scroll(int(-1*(e.delta)), "units")) 
-
-scrollable_frame.bind('<Configure>', lambda e: main_scroll_canvas.configure(scrollregion=main_scroll_canvas.bbox("all")))
-# --------------------------------------------------
-
-# Apply styles
+# Apply ttk styles so the app does not inherit OS dark mode
 setup_styles()
 
-# Configure root background
+# Direct layout without scrollbar
 root.configure(bg=ProfessionalTheme.COLORS['background'])
 
 # Create main container with modern layout
-# made into scrollable_frame to allow for smaller screens
-main_container = ttk.Frame(scrollable_frame, padding="0")
+main_container = ttk.Frame(root, padding="0")
 main_container.pack(fill="both", expand=True)
 
 # Header section
